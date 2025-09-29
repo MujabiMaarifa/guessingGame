@@ -28,7 +28,7 @@ fn main() {
         match guess.cmp(&secret_number) {
             Ordering::Less => println!("Opps!! Too small"),
             Ordering::Greater => println!("Ohh! Too large"),
-            Ordering::Equal =>{
+            Ordering::Equal => {
                 println!("Hurray!! You win");
                 break;
             }
